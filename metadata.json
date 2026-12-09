@@ -1,0 +1,6 @@
+{
+  "name": "JOYA AI",
+  "description": "Bilingual (Hindi, English, Hinglish) holographic Android assistant with local phone control, multi-provider AI streaming, hybrid voice, floating orb, and private local memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

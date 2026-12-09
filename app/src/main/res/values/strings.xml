@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">JOYA AI</string>
+    <string name="accessibility_service_description">Allows JOYA AI to read visible on-screen text only when you explicitly request it (skipping password fields and protected screens).</string>
+</resources>
